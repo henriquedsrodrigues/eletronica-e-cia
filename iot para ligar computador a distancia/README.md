@@ -31,7 +31,9 @@ Pelo aplicativo do celular, dentro do template, crie um novo widget do tipo "bot
 
 # Programação do ESP32 e teste
 
-*OBSERVAÇÃO: garanta que a comunicação entre computador e ESP32 está ocorrendo corretamente. Também confira se o Arduino IDE está devidamente configurado para manipular a placa. Instale o core para ESP32 e a biblioteca Blynk, de Volodymyr Shymanskyy; *
+*Código gerado com auxílio da IA generativa Sonnet 5*
+
+*OBSERVAÇÃO: garanta que a comunicação entre computador e ESP32 está ocorrendo corretamente. Também confira se o Arduino IDE está devidamente configurado para manipular a placa. Instale o core para ESP32 e a biblioteca Blynk, de Volodymyr Shymanskyy.*
 
 Ligue sua placa ESP32 com WI-FI ao computador via cabo, e inicie o Arduino IDE. Copie e cole [Código do ESP32](liga_desliga_pc_generico.cpp) na IDE. O ESP32 vai criar uma rede WIFI denominada "iot_Config". Conecte nela e vá para as opções de configuração/gerenciamento da rede. Após isso, um menu irá aparecer na tela; utilize ele para cadastrar uma rede WIFI no ESP32. Se desejar mudar de rede, pressione o botão "boot" por 3 segundos e comece a configuração do zero.
 ```
