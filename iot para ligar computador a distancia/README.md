@@ -8,7 +8,7 @@ Como observado na Figura 1, um sinal percorre o diodo infravermelho emissor (ent
 Assim, problemas elétricos na parte do ESP32 não afetam a parte da placa-mãe, e vice-versa.
 
 <div align="center"> Figura 1 </div>
-
+</p>
 <p align="center">
   <img src="imagens/imagem-octacoplador.png" width="500">
 </p>
@@ -17,7 +17,7 @@ Assim, problemas elétricos na parte do ESP32 não afetam a parte da placa-mãe,
 Na Figura 2, é demonstrada uma imagem do esquema do circuito. As entradas Power SW+ e Power SW- representam os dois pinos do cabo responsável por ligar o botão liga/desliga do computador a placa mãe. Neste esquema, elas são ligadas em paralelo a saída do PC817, permitindo o botão liga/desliga funcionar independentemente. O resistor R1, de 200 ohms, limita a corrente que chega ao LED infravermelho interno do octacoplador. Sem ele, o LED pode sofrer sobrecarga e apresentar defeito. O resistor R2, de mesmo valor, faz parte de um circuito pull-dowm, responsável por manter o nível lógico baixo na segunda parte do circuito. A entrada "Sinal" é uma porta digital do ESP32 a escolha do usuário. Neste projeto, é a porta 14 (como visto em [Código do ESP32](liga_desliga_pc_generico.cpp)). A bateria utilizada no projeto são duas pilhas de 1.5V AA em série.
 
 <div align="center"> Figura 2 </div>
-
+</p>
 <p align="center">
   <img src="imagens/Figura 2.png" width="500">
 </p>
@@ -67,3 +67,23 @@ void loop() {
 ```
 
 Após isso, verifique e carregue o código no ESP32. Fique atento se o modo de download do ESP32 está ativo; isso pode gerar erros de carregamento. Após a devida configuração, conecte a placa a qualquer fonte de alimentação para testar. Se estiver tudo ok, o dispositivo aparecerá como "Online" no template do Blynk. A Figura 3 demonstra um circuito de teste; se tudo estiver ok, ao acionar o botão no app, o LED irá piscar na protoboard.
+
+# Anexo
+
+No anexo estão inclusas as imagens do circuito montado e instalado no computador.
+
+<div align="center"> Figura 3 </div>
+</p>
+<p align="center">
+  <img src="imagens/Circuito montado.jpeg" width="500">
+</p>
+<div align="center"> Fonte: Autoria própria </div>
+
+</p>
+
+<div align="center"> Figura 4 </div>
+</p>
+<p align="center">
+  <img src="imagens/Circuito no computador.jpeg" width="500">
+</p>
+<div align="center"> Fonte: Autoria própria </div>
