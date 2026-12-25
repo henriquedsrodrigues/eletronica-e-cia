@@ -1,3 +1,8 @@
+## Escudo metreológico
+
+Nesta pasta há os modelos 3D que compõe o escudo metereológico utilizado para proteger o sensor de temperatura e umidade DHT22. O sensor será fixado dentro do escudo utilizando uma fita dupla face.
+
+Os devidos créditos estão no tópico abaixo. 
 
 ## Créditos
 
