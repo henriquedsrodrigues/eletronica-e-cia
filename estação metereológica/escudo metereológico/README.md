@@ -32,19 +32,11 @@ Nas Figuras 1 e 2, está presente o sensor de umidade e temperatura DHT22. As li
 
 ## Modelos 3D
 
-Nesta pasta há os modelos 3D que compõe o escudo metereológico utilizado para proteger o DHT22. O sensor será fixado dentro do escudo utilizando uma fita dupla face. Os devidos créditos estão no tópico abaixo. 
+Os modelos 3D que compõem o escudo metereológico estão disponíveis nesta pasta no formato .stl. O arquivo escudo_montado.stl serve apenas como referência; os outros dois que devem ser impressos. Os modelos foram feitos com o auxílio da IA DeepSeek V4.1 Flash, com o nível de esforço médio.
 
-## Créditos
-
-Escudo de radiação solar
-[Solar-radiation-shield](https://github.com/scientress/solar-radiation-shield),
-de Jenny ([scientress](https://github.com/scientress)),
-inspirado no [escudo de radiação](https://www.thingiverse.com/thing:1067700)
- da [micromet's](https://www.thingiverse.com/micromet). 
-
-Nenhuma alteração foi realizada.
-
-Licenciado sob
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
-
-![rendered image](radiation%20shield%20rendered.png)
+<div align="center"> Figura 4 </div>
+</p>
+<p align="center">
+  <img src="../imagens/escudo_montado.png" width="800">
+</p>
+<div align="center"> Fonte: Elaborada pelo autor, 2026. </div>
