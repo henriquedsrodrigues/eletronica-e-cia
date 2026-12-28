@@ -9,6 +9,6 @@ que retransmitirá os dados para um dispositivo conectado à internet. No primei
 <div align="center"> Figura 1 </div>
 </p>
 <p align="center">
-  <img src="imagens/emissor_receptor_data_hora.png" width="300">
+  <img src="imagens/emissor_receptor_data_hora.png" width="1000">
 </p>
 <div align="center"> Fonte: Elaborada pelo autor, 2026.
