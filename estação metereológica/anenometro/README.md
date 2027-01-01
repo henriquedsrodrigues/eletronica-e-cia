@@ -1,13 +1,15 @@
 # Anemômetro
 
 O anemômetro é um dispositivo que mede a velocidade do vento com base na rotação de um eixo (Figura 1).
-Neste projeto, será utilizado um sensor X para medir a velocidade angular do anemômetro em torno do seu próprio eixo.
-Utilizando a equação 1, é possível deduzir a velocidade do vento através da velocidade angular e do raio do eixo.
+Neste projeto, será utilizado o sensor KY-025 para detectar as rotações do anemômetro em torno do seu próprio eixo e, a partir da frequência dos pulsos gerados, determinar sua velocidade angular.
+Utilizando as equação abaixo, é possível deduzir a velocidade do vento através da frequência de rotação do eixo.
 
 $$
-v = \frac{2\pi \cdot f \cdot r}{1}
+v = 2\pi \cdot f \cdot r
 $$
 
-$$
-v = \omega \cdot r
-$$
+O raio do eixo rorativo do anenômetro mede 13mm. Adotando $$\pi$$ como 3,14159:
+
+$$v = 2\pi \cdot f \cdot 0,013 \approx 0,0817f$$
+
+Será posicionado 1 imã no eixo do anenômetro. O sensor KY-025 (Figura 2) possui um bulbo com duas lâminas metálicas. Quando o campo magnético se aproxima, as lâminas se fecham, e o módulo envia um nível baixo na saída digital. Desse modo, definindo um determinado período de tempo para registrar cada sinal, é possivel deduzir a frequência de rotação do eixo. O padrão adotado será o RPM (rotações por minuto).
